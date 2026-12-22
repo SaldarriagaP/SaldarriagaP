@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hola, soy Pablo 👋
 
-<!--
-**SaldarriagaP/SaldarriagaP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Sistemas e Informática** y desarrollador web, en la región Piura (Sullana, Perú). Actualmente hago prácticas preprofesionales desarrollando sistemas web completos.
 
-Here are some ideas to get you started:
+#### 💻 Lenguajes y frameworks
+- **Backend:** PHP (Laravel), Python (Django)
+- **Frontend:** JavaScript, Vue.js, React
+- **Bases de datos:** MySQL
+- **Otros:** HTML, CSS, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌐 Redes e infraestructura
+- Fundamentos de redes: modelo OSI/TCP-IP, subneteo, VLAN, enrutamiento
+- Configuración básica de equipos Cisco (Packet Tracer)
+- Electrónica y redes domésticas
+
+#### 🛠️ Entorno de trabajo
+- Windows, Laragon, entornos de desarrollo locales
+
+#### 📂 Proyectos destacados
+- **Desktop Botica**: POS de escritorio offline-first para Boticas Solidaria
+- **SIGTHC**: sistema de historias clínicas en Django
+- **Sullana IoT**: sistema web para proyecto IoT (tesis)
+- **Sistema_Ticket**: sistema de tickets
+- **ResCevicheria_PaginaWeb**: página web para restaurante
